@@ -9,7 +9,7 @@ dependencies = [
     "rasterio",
     "pillow",
     "tensorboard",
-    "setuptools<81",
+    "setuptools<85",
     "matplotlib>=3.11.2",
 ]
 
